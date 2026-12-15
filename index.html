@@ -1,192 +1,287 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Website</title>
-    <link rel="stylesheet" href="Style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puneet Anurag Pidaparthy · Software Engineer</title>
+  <meta name="description" content="Puneet Anurag Pidaparthy: software engineer building FastAPI, Spring Boot and React/TypeScript systems for financial services. Open to SDE, backend and full-stack roles." />
+  <meta property="og:title" content="Puneet Anurag Pidaparthy · Software Engineer" />
+  <meta property="og:description" content="I build APIs, workflows and review tools for teams that can't afford mistakes." />
+  <meta property="og:image" content="assets/puneet.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <canvas id="network" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
 
-    <!-- Header Section -->
-    <header class="header">
-        <a href="#" class="logo"><span>Puneet Anurag Pidaparthy</span></a>
+  <header class="nav">
+    <a href="#top" class="logo"><span class="logo-mark">PA</span><span class="logo-text">pidaparthy<span class="blink">_</span></span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="palette-btn" id="openPalette" aria-label="Open command palette"><kbd>⌘</kbd><kbd>K</kbd></button>
+  </header>
 
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> Open to SDE · Backend · Full-Stack roles in the US</p>
+        <h1>
+          I build systems<br />
+          <span class="grad" id="rotator">that move money safely.</span>
+        </h1>
+        <p class="lede">
+          I'm <strong>Puneet Anurag Pidaparthy</strong>, a software engineer who turns messy operational rules into
+          typed APIs, clear workflows and interfaces people actually enjoy using. Currently building compliance
+          review tooling on a <strong>JPMorganChase</strong> engagement.
+        </p>
+        <div class="cta">
+          <a class="btn primary magnetic" href="#projects">See my work <span>→</span></a>
+          <a class="btn ghost magnetic" href="assets/Puneet_Anurag_Pidaparthy_Resume.pdf" target="_blank" rel="noopener">Résumé ↓</a>
+          <a class="icon-link" href="https://github.com/pidaparthyanurag" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5Z"/></svg>
+          </a>
+          <a class="icon-link" href="https://www.linkedin.com/in/puneetanurag/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2ZM7.1 20.5H3.5V9h3.6v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></svg>
+          </a>
+        </div>
+      </div>
 
-        <i class="fa-solid fa-bars" id="menu-icon"></i>
-        <a class="visit-btn" href="https://github.com/pidaparthyanurag" target="_blank" rel="noopener">Visit GitHub</a>
-    </header>
+      <div class="terminal tilt" aria-label="Animated terminal introduction">
+        <div class="term-bar">
+          <span class="r"></span><span class="y"></span><span class="g"></span>
+          <span class="term-title">puneet@portfolio: ~</span>
+        </div>
+        <pre class="term-body" id="terminal"></pre>
+      </div>
+    </section>
 
-    <!-- About Section -->
+    <!-- STATS -->
+    <section class="stats reveal">
+      <div class="stat"><span class="num" data-count="100" data-suffix="K+">0</span><span class="label">transactions / day on services I built at Dell</span></div>
+      <div class="stat"><span class="num" data-count="3.5" data-decimals="1" data-suffix=" yrs">0</span><span class="label">shipping production software at JPMorganChase, Dell &amp; Cognizant</span></div>
+      <div class="stat"><span class="num" data-count="21" data-suffix="">0</span><span class="label">API tests guarding the caseflow workflow</span></div>
+      <div class="stat"><span class="num" data-count="3.8" data-decimals="1" data-suffix=" GPA">0</span><span class="label">M.S. Computer Science, University of the Pacific</span></div>
+    </section>
+
+    <!-- ABOUT -->
     <section id="about" class="about">
-        <div class="about-container">
-            <div class="info-box">
-                <div class="text">
-                    <h3>Hi</h3>
-                    <h1>Puneet Anurag</h1>
-                    <span>Full Stack Developer</span>
-                </div>
-
-                <div class="btn-group">
-                    <a href="https://www.linkedin.com/in/puneetanurag/" class="btn" target="_blank" rel="noopener">LinkedIn</a>
-                    <a href="#contact" class="btn">Contact</a>
-                </div>
-
-                <div class="socials">
-                    <a href="https://github.com/your-github-profile" target="_blank">
-                        <i class="fa-brands fa-github"></i>
-                    </a>
-                    <a href="https://linkedin.com/in/your-linkedin-profile" target="_blank">
-                        <i class="fa-brands fa-linkedin"></i>
-                    </a>
-                </div>
-            </div>
+      <div class="section-head reveal">
+        <span class="index">01</span>
+        <h2>About</h2>
+      </div>
+      <div class="about-grid">
+        <div class="portrait reveal">
+          <div class="portrait-frame">
+            <img src="assets/puneet.jpg" alt="Portrait of Puneet Anurag Pidaparthy" loading="lazy" />
+          </div>
+          <div class="portrait-tag"><span class="dot"></span> Roseville, CA · open to relocate</div>
         </div>
+        <div class="about-copy reveal">
+          <p class="big">
+            I like software that is <em>boring in production</em>: typed contracts, migrations that roll forward
+            cleanly, tests that catch the permission bug before release, and logs you can actually debug from.
+          </p>
+          <p>
+            My work sits where business rules meet engineering. At <strong>JPMorganChase</strong> I build FastAPI
+            services and a React + TypeScript case-management UI that analysts use to review flagged records,
+            with OAuth 2.0 and role-based access behind AWS API Gateway. At <strong>Dell</strong> I worked on
+            Spring Boot order and inventory services on a platform processing 100K+ transactions a day, moved
+            legacy services to Kubernetes, and introduced Kafka events and Redis caching to cut synchronous calls.
+          </p>
+          <div class="principles">
+            <div class="principle"><span>⚙️</span><h4>Correct first</h4><p>Validation, permissions and audit trails aren't extras. They're the product.</p></div>
+            <div class="principle"><span>🧪</span><h4>Proven by tests</h4><p>PyTest, JUnit, Jest: if it matters, there's a test that fails when it breaks.</p></div>
+            <div class="principle"><span>🛰️</span><h4>Observable</h4><p>Request IDs, structured logs and dashboards, so incidents take minutes, not days.</p></div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-        <h2 class="section-title">Experience</h2>
-        <div class="experience-info">
-            <img src="Images/image.JPG" alt="Experience Image">
-        </div>
-        <div class="experience-info">
-            <div class="grid">
-                <div class="grid-card">
-                    <i class="fa-solid fa-code"></i>
-                    <span>Full-Stack Developer</span>
-                    <h3>6 months</h3>
-                    <p>COGNIZANT TECHNOLOGY SOLUTIONS INDIA Pvt. Ltd(Cognizant).. 
-                        June 2022 - Dec 2022 
-                        ● Designed and developed scalable front-end interfaces using React.js and TypeScript for dynamic user experiences. 
-                        ● Built and optimized back-end services and APIs using Node.js and Express.js to streamline data flow. 
-                        ● Implemented efficient database solutions using MongoDB and PostgreSQL, contributed to agile workflows through sprint planning 
-                        and code reviews, and enhanced application performance by optimizing code, resolving bugs, and integrating best practices.</p>
-                </div>
-                <div class="grid-card">
-                    <i class="fa-solid fa-code"></i>
-                    <span>AI Developer Intern</span>
-                    <h3>6 months</h3>
-                    <p>SmartBridge Educational Services Pvt.Ltd. 
-                        April 2021 - Feb 2022 
-                        ● Developed a project titled” Forest Combustion  Recognition using AI ”, leveraging machine learning techniques for early detection 
-                        of forest fires.. 
-                        ● Worked under the guidance of a project mentor, gaining hands-on experience in developing and fine tuning machine learning 
-                        models and data preprocessing techniques. 
-                        ● Demonstrated proficiency in implementing AI-driven solutions,applying machine learning algorithms and optimizing model 
-                        performance for real-world applications. </p>
-                </div>
-            </div>
-        </div>
+    <!-- EXPERIENCE -->
+    <section id="work" class="work">
+      <div class="section-head reveal">
+        <span class="index">02</span>
+        <h2>Experience</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-line"><div class="timeline-progress" id="timelineProgress"></div></div>
+
+        <article class="job reveal">
+          <div class="job-meta"><span class="when">Jan 2025 — Present</span><span class="where">Consulting via Braven Technologies &amp; VINYO</span></div>
+          <div class="job-card tilt">
+            <h3>Software Development Engineer <span class="at">@ JPMorganChase</span></h3>
+            <ul>
+              <li>Built and maintained <b>FastAPI + Pydantic</b> services for compliance and exception reviews; moved long validation and export jobs to <b>Celery workers on Redis</b>.</li>
+              <li>Developed a <b>React + TypeScript</b> case-management UI with multi-step forms, Recharts dashboards and paginated API results for analysts reviewing flagged records.</li>
+              <li>Maintained <b>PostgreSQL</b> schemas and <b>Flyway</b> migrations; indexed audit records in <b>OpenSearch</b> for filtering and historical lookup.</li>
+              <li>Integrated <b>OAuth 2.0 + RBAC</b> behind <b>AWS API Gateway</b> and kept OpenAPI docs current for consuming teams.</li>
+              <li>Wrote <b>PyTest</b> and <b>Jest / React Testing Library</b> suites that catch permission and schema regressions before release.</li>
+            </ul>
+            <div class="chips"><span>FastAPI</span><span>Celery</span><span>Redis</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span><span>OpenSearch</span><span>AWS</span></div>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-meta"><span class="when">Aug 2022 — Dec 2022</span><span class="where">Hyderabad, India</span></div>
+          <div class="job-card tilt">
+            <h3>Associate – Projects (Software Engineer) <span class="at">@ Cognizant</span></h3>
+            <ul>
+              <li>Developed three <b>Spring Boot REST microservices</b> for a retail inventory-tracking module on <b>PostgreSQL</b>, with file storage on <b>Amazon S3</b>.</li>
+              <li>Updated <b>Swagger / OpenAPI</b> documentation and resolved <b>SonarQube</b> findings in existing Java services ahead of client releases.</li>
+            </ul>
+            <div class="chips"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span><span>S3</span><span>OpenAPI</span></div>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-meta"><span class="when">Jun 2021 — Aug 2022</span><span class="where">Bengaluru · Dell Digital, Commerce &amp; Order Mgmt</span></div>
+          <div class="job-card tilt">
+            <h3>Junior Software Engineer <span class="at">@ Dell Technologies</span></h3>
+            <ul>
+              <li>Built <b>Spring Boot</b> services for order validation, inventory updates and fulfillment on a platform handling <b>100K+ transactions per day</b>.</li>
+              <li>Helped migrate legacy services from <b>Pivotal Cloud Foundry to Kubernetes</b>: deployment config, integration checks, troubleshooting.</li>
+              <li>Implemented <b>Kafka</b>-based inventory updates and <b>Redis</b> caching to reduce synchronous calls and improve response times.</li>
+              <li>Worked on <b>GitLab CI / Jenkins</b> pipelines with SonarQube and Checkmarx; investigated incidents with <b>Splunk</b> and <b>Prometheus</b>.</li>
+            </ul>
+            <div class="chips"><span>Spring Boot</span><span>Kafka</span><span>Redis</span><span>Kubernetes</span><span>Jenkins</span><span>Splunk</span></div>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-meta"><span class="when">2023 — 2024</span><span class="where">Stockton, CA</span></div>
+          <div class="job-card tilt edu">
+            <h3>M.S. Computer Science <span class="at">@ University of the Pacific</span></h3>
+            <p class="muted">GPA 3.8 · Graduate project: GamerBot, an informational chatbot for gamers and creators built with Python and Panel. Before that: B.Tech in Computer Science, GITAM University.</p>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- PROJECTS -->
     <section id="projects" class="projects">
-        <h2 class="section-title">Recent Projects</h2>
-        <div class="projects-grid">
-            <div class="project-card">
-                <img src="Images/image.JPG" alt="Project X">
-                <h3>Vehicle Navigation Software</h3>
-                <p>I led the creation of a vehicle navigation app that aimed to make navigation effortless for users. Working closely with the UI/UX team. One of the key features we added was the integration of Google Maps API, which allowed users to explore maps, find locations, and plan routes directly within our app, making navigation smoother than ever.
-                    To ensure the codebase was well-structured and easy to maintain, I used Visual Studio Code as my main tool for writing HTML and CSS. This helped keep our code clean and organized, making it easier for the team to collaborate and make changes as needed.
-                    We made sure our app was accessible to users on all devices by implementing responsive design principles. This meant that whether someone was using a smartphone, tablet, or computer, they could easily navigate through our app without any hassle.
-                    Throughout the project, we used tools like Git for version control and Slack for communication. This helped us stay organized, track changes, and collaborate effectively, ensuring that everyone was on the same page
-                    </p>
-            </div>
+      <div class="section-head reveal">
+        <span class="index">03</span>
+        <h2>Selected projects</h2>
+      </div>
 
-            <div class="project-card">
-                <img src="Images/image.JPG" alt="Project Y">
-                <h3>Social Distancing Detector System</h3>
-                <p>As part of my Under Graduation Project from January 2021 to July 2021, I aimed to develop a system that could identify social distancing compliance in image/video streams.
-                    My responsibility was to design and implement a Social Distancing Detector System using computer vision and deep learning algorithms.
-                    The approach involved:
-                    1. Utilizing YOLOv3 to detect humans in the frame.
-                    2. Calculating the distance between detected individuals.
-                    3. Categorizing people into High, Low, and Not at risk based on their proximity.
-                    The system effectively identified social distancing adherence, contributing to public health measures during the ongoing pandemic.
-                    </p>
-            </div>
-
-            <div class="project-card">
-                <img src="Images/image.JPG" alt="Project Z">
-                <h3>GamerBot</h3>
-                <p>As part of my Graduation Project from August 2023 to December 2023, the aim was to create an informative chatbot, GamerBot, catering to gamers and content creators.
-                    My responsibility involved developing the chatbot interface, utilizing JupyterLab and Panel, and providing detailed information about games.
-                    The approach included:
-                    1. Implementing the chat interface using Panel.
-                    2. Employing Python for data preprocessing and chatbot interface development.
-                    GamerBot successfully served as an informative tool for gamers, offering detailed information on games, addressing the challenge of newcomers understanding key aspects of gaming
-                    </p>
-            </div>
-
-            <div class="project-card">
-                <img src="Images/image.JPG" alt="Project A">
-                <h3>Forest Combustion recognition using AI </h3>
-                <p>The proposed Forest Fire Prediction model is based on neural networks (CNN) incorporated into an alert system. ·These include observers in the form of patrols or monitoring towers, aerial and satellite monitoring and increasingly promoted detection and monitoring systems based on optical camera sensors, and different types of detection sensors or their combination. The developmental approach of the proposed system includes two modules: Forest Fire Identification: Identification of fire-affected areas. Forest Fire Management: Remedial measures for Forest Fire is all about detecting where the fire initiated in the forest.</p>
-            </div>
-
-            <div class="project-card">
-                <img src="Images/image.JPG" alt="Project A">
-                <h3>Campus Tour Virtual Reality </h3>
-                <p>the goal was to create an immersive Virtual Reality (VR) campus tour. My responsibility included enhancing the VR experience, improving user and guide character movement, and addressing glitches in the animation. I implemented improvements such as:
-                    1. Enhanced user and guide character movement.
-                    2. Improved immersion by adding audio during the virtual campus tour. 
-                    3. Resolved glitches by replacing the object collision method with the more effective Physics.OverlapSphere method. The VR Campus Tour provided a realistic and glitch-free experience, achieving the project's primary objective of effective campus exploration.
-                   </p>
-            </div>
-
-            <div class="project-card">
-                <img src="Images/image.JPG" alt="Project A">
-                <h3>Dashboard(Anime) </h3>
-                <p>Anime Dashboard Project:
-                    •	Developed an interactive dashboard showcasing top anime rankings, featuring dynamic graphs and charts.
-                    •	Utilized a Kaggle dataset, performed data cleaning, and visualized insights using Power BI.
-                    •	Designed the dashboard with a focus on storytelling to present data in an engaging and intuitive manner.
-                    •	Gained valuable experience in creating and interpreting graphical representations to enhance data understanding.
-                    </p>
-            </div>
-
-            <div class="project-card">
-                <img src="Images/image.JPG" alt="Project Z">
-                <h3>Pacific World</h3>
-                <p>The Pacific World project aimed to improve the on-campus student laundry experience by addressing challenges like machine availability and wait times. Developed using Axure, the prototype featured a secure login system, a real-time machine tracker, and a notification system for laundry completion. It included three key pages—Login, User Details, and Tracker—ensuring user-friendly interaction. Usability testing with eight participants showed high satisfaction, confirming the application's effectiveness. The project successfully tackled all research questions, with future improvements suggested in audio notifications and enhanced UI/UX, making laundry management more efficient for students.
-                    </p>
-            </div>
-
-            
+      <article class="feature reveal">
+        <div class="feature-copy">
+          <span class="badge">Flagship</span>
+          <h3>CaseFlow</h3>
+          <p>
+            A case-review workflow platform. Analysts triage flagged records, reviewers escalate or close them, and
+            every change is written to an append-only audit trail with the request ID that caused it. CSV exports run
+            in the background so they never time out.
+          </p>
+          <ul class="feature-points">
+            <li><span>▸</span> State machine with per-role transitions; the API tells the UI which buttons to show</li>
+            <li><span>▸</span> JWT auth + RBAC, Alembic migrations, request-ID tracing</li>
+            <li><span>▸</span> Celery workers stream exports in batches; the UI polls job status</li>
+            <li><span>▸</span> 21 API tests + CI against real PostgreSQL + Docker build</li>
+          </ul>
+          <div class="chips"><span>FastAPI</span><span>PostgreSQL</span><span>Celery</span><span>Redis</span><span>React</span><span>TypeScript</span><span>Docker</span><span>GitHub Actions</span></div>
+          <div class="cta">
+            <a class="btn primary magnetic" href="https://github.com/pidaparthyanurag/caseflow" target="_blank" rel="noopener">View code →</a>
+          </div>
         </div>
+        <div class="feature-visual">
+          <div class="flow" id="flow">
+            <div class="flow-node n-open" data-step="0">open</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node n-review" data-step="1">in_review</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node n-esc" data-step="2">escalated</div>
+            <div class="flow-arrow">→</div>
+            <div class="flow-node n-closed" data-step="3">closed</div>
+          </div>
+          <div class="audit" id="audit">
+            <div class="audit-head">audit_events <span>live</span></div>
+            <ul id="auditList"></ul>
+          </div>
+          <div class="shot">
+            <img src="https://raw.githubusercontent.com/pidaparthyanurag/caseflow/main/docs/screenshots/case-detail.png" alt="CaseFlow case detail screen" loading="lazy" />
+          </div>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <a class="project tilt reveal" href="https://github.com/pidaparthyanurag/nl-security-control" target="_blank" rel="noopener">
+          <div class="project-top"><span class="emoji">🛡️</span><span class="arrow">↗</span></div>
+          <h3>NL Security Control</h3>
+          <p>Control a home-security system in plain English: “arm the system in away mode”, “add user Sarah with PIN 4321”. Intent parsing, PIN masking in logs, correlation IDs.</p>
+          <div class="chips"><span>Node.js</span><span>Express</span><span>TypeScript</span><span>Next.js</span><span>Zod</span><span>Jest</span></div>
+        </a>
+        <a class="project tilt reveal" href="https://github.com/pidaparthyanurag/softlight-figma-converter" target="_blank" rel="noopener">
+          <div class="project-top"><span class="emoji">🎨</span><span class="arrow">↗</span></div>
+          <h3>Figma → HTML/CSS</h3>
+          <p>A CLI that pulls a frame from the Figma REST API, maps it to a framework-agnostic UI model, and generates clean HTML and CSS: fills, strokes, shadows and typography.</p>
+          <div class="chips"><span>Node.js</span><span>Figma API</span><span>Code generation</span></div>
+        </a>
+        <div class="project tilt reveal">
+          <div class="project-top"><span class="emoji">🎥</span><span class="arrow">◎</span></div>
+          <h3>Social Distancing Detector</h3>
+          <p>Undergraduate project: YOLOv3 person detection on video streams, pairwise distance estimation, and high / low / no-risk classification for each person in frame.</p>
+          <div class="chips"><span>Python</span><span>YOLOv3</span><span>OpenCV</span><span>Deep learning</span></div>
+        </div>
+        <div class="project tilt reveal">
+          <div class="project-top"><span class="emoji">🎮</span><span class="arrow">◎</span></div>
+          <h3>GamerBot</h3>
+          <p>Graduate project: a chatbot that gives newcomers clear, detailed information about games, with a conversational interface built in JupyterLab and Panel.</p>
+          <div class="chips"><span>Python</span><span>Panel</span><span>NLP</span></div>
+        </div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
+    <!-- STACK -->
+    <section id="stack" class="stack">
+      <div class="section-head reveal">
+        <span class="index">04</span>
+        <h2>Stack</h2>
+      </div>
+      <p class="muted reveal">Hover a group to light up what I use in it. Tools I reach for daily glow brighter.</p>
+      <div class="stack-groups reveal" id="stackGroups"></div>
+    </section>
+
+    <!-- CONTACT -->
     <section id="contact" class="contact">
-        <div class="input-box">
-            <h2 class="section-title">Contact Me</h2>
-            <div class="input">
-                <input type="text" placeholder="example@email.com">
-                <i class="fa-solid fa-envelope"></i>
-            </div>
-            <div class="btn">Submit</div>
+      <div class="contact-card reveal">
+        <span class="index">05</span>
+        <h2>Let's build something<br /><span class="grad">that holds up in production.</span></h2>
+        <p>I'm looking for Software Engineer, Backend or Full-Stack roles anywhere in the US. Notice period: two weeks.</p>
+        <div class="cta center">
+          <a class="btn primary magnetic" href="mailto:puneet.anurag@gmail.com">puneet.anurag@gmail.com</a>
+          <button class="btn ghost magnetic" id="copyEmail">Copy email</button>
+          <a class="btn ghost magnetic" href="https://www.linkedin.com/in/puneetanurag/" target="_blank" rel="noopener">LinkedIn ↗</a>
         </div>
+      </div>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer>
-        <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <p class="copyright">All Rights Reserved | Puneet Anurag</p>
-    </footer>
+  <footer>
+    <span>© <span id="year"></span> Puneet Anurag Pidaparthy</span>
+    <span class="muted">Hand-built with HTML, CSS and vanilla JS · press <kbd>/</kbd> for commands</span>
+  </footer>
 
-    <script src="script.js"></script>
+  <!-- COMMAND PALETTE -->
+  <div class="palette" id="palette" hidden>
+    <div class="palette-box" role="dialog" aria-label="Command palette">
+      <input id="paletteInput" placeholder="Type a command… (try “projects”, “resume”, “email”)" autocomplete="off" />
+      <ul id="paletteList"></ul>
+      <div class="palette-foot"><kbd>↑</kbd><kbd>↓</kbd> navigate · <kbd>↵</kbd> run · <kbd>esc</kbd> close</div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+
+  <script src="main.js"></script>
 </body>
 </html>
